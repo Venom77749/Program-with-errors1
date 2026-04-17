@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Программа с ошибками1/Программа с ошибками1.vcxproj" />
+</Solution>
